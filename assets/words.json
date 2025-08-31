@@ -1,0 +1,1202 @@
+[
+  {
+    "id": 1,
+    "headword": "customer",
+    "pos": "名",
+    "jp": "客"
+  },
+  {
+    "id": 2,
+    "headword": "servant",
+    "pos": "名",
+    "jp": "使用人；召使"
+  },
+  {
+    "id": 3,
+    "headword": "display",
+    "pos": "名",
+    "jp": "（商品などの）陳列"
+  },
+  {
+    "id": 4,
+    "headword": "president",
+    "pos": "名",
+    "jp": "社長；大統領"
+  },
+  {
+    "id": 5,
+    "headword": "delivery",
+    "pos": "名",
+    "jp": "配達；送付"
+  },
+  {
+    "id": 6,
+    "headword": "interview",
+    "pos": "名",
+    "jp": "面接"
+  },
+  {
+    "id": 7,
+    "headword": "receipt",
+    "pos": "名",
+    "jp": "領収書；受け取り"
+  },
+  {
+    "id": 8,
+    "headword": "engineer",
+    "pos": "名",
+    "jp": "技術者"
+  },
+  {
+    "id": 9,
+    "headword": "dealer",
+    "pos": "名",
+    "jp": "貿易業者；卸業者"
+  },
+  {
+    "id": 10,
+    "headword": "path",
+    "pos": "名",
+    "jp": "歩道；散歩道"
+  },
+  {
+    "id": 11,
+    "headword": "credit card",
+    "pos": "名",
+    "jp": "クレジットカード"
+  },
+  {
+    "id": 12,
+    "headword": "court",
+    "pos": "名",
+    "jp": "裁判所"
+  },
+  {
+    "id": 13,
+    "headword": "copyright",
+    "pos": "名",
+    "jp": "著作権；版権"
+  },
+  {
+    "id": 14,
+    "headword": "consultant",
+    "pos": "名",
+    "jp": "コンサルタント；顧問"
+  },
+  {
+    "id": 15,
+    "headword": "composer",
+    "pos": "名",
+    "jp": "作曲家"
+  },
+  {
+    "id": 16,
+    "headword": "secretary",
+    "pos": "名",
+    "jp": "秘書；（各省の）長官"
+  },
+  {
+    "id": 17,
+    "headword": "seminar",
+    "pos": "名",
+    "jp": "研究会；ｾﾐﾅｰ"
+  },
+  {
+    "id": 18,
+    "headword": "laborer",
+    "pos": "名",
+    "jp": "作業員"
+  },
+  {
+    "id": 19,
+    "headword": "message",
+    "pos": "名",
+    "jp": "伝言"
+  },
+  {
+    "id": 20,
+    "headword": "journalist",
+    "pos": "名",
+    "jp": "ジャーナリスト"
+  },
+  {
+    "id": 21,
+    "headword": "employer",
+    "pos": "名",
+    "jp": "雇用者"
+  },
+  {
+    "id": 22,
+    "headword": "lawyer",
+    "pos": "名",
+    "jp": "弁護士；法律家"
+  },
+  {
+    "id": 23,
+    "headword": "librarian",
+    "pos": "名",
+    "jp": "図書館員"
+  },
+  {
+    "id": 24,
+    "headword": "license",
+    "pos": "名",
+    "jp": "免許"
+  },
+  {
+    "id": 25,
+    "headword": "mall",
+    "pos": "名",
+    "jp": "モール；ショッピングセンター"
+  },
+  {
+    "id": 26,
+    "headword": "performer",
+    "pos": "名",
+    "jp": "役者；演奏者"
+  },
+  {
+    "id": 27,
+    "headword": "memo",
+    "pos": "名",
+    "jp": "覚書；メモ"
+  },
+  {
+    "id": 28,
+    "headword": "receptionist",
+    "pos": "名",
+    "jp": "受付係"
+  },
+  {
+    "id": 29,
+    "headword": "motorcycle",
+    "pos": "名",
+    "jp": "オートバイ"
+  },
+  {
+    "id": 30,
+    "headword": "officer",
+    "pos": "名",
+    "jp": "役人；公務員"
+  },
+  {
+    "id": 31,
+    "headword": "operator",
+    "pos": "名",
+    "jp": "操作者；電話交換手"
+  },
+  {
+    "id": 32,
+    "headword": "fire engine",
+    "pos": "名",
+    "jp": "消防車"
+  },
+  {
+    "id": 33,
+    "headword": "owner",
+    "pos": "名",
+    "jp": "所有者；持ち主"
+  },
+  {
+    "id": 34,
+    "headword": "package",
+    "pos": "名",
+    "jp": "梱包；包装"
+  },
+  {
+    "id": 35,
+    "headword": "pamphlet",
+    "pos": "名",
+    "jp": "小冊子；パンフレット"
+  },
+  {
+    "id": 36,
+    "headword": "manager",
+    "pos": "名",
+    "jp": "経営者；支配人；部長"
+  },
+  {
+    "id": 37,
+    "headword": "audio-visual",
+    "pos": "形",
+    "jp": "視聴覚の"
+  },
+  {
+    "id": 38,
+    "headword": "attire",
+    "pos": "名",
+    "jp": "衣装"
+  },
+  {
+    "id": 39,
+    "headword": "bookkeeper",
+    "pos": "名",
+    "jp": "帳簿係"
+  },
+  {
+    "id": 40,
+    "headword": "telegram",
+    "pos": "名",
+    "jp": "電報"
+  },
+  {
+    "id": 41,
+    "headword": "blueprint",
+    "pos": "名",
+    "jp": "青写真"
+  },
+  {
+    "id": 42,
+    "headword": "bonus",
+    "pos": "名",
+    "jp": "特別手当"
+  },
+  {
+    "id": 43,
+    "headword": "tour",
+    "pos": "名",
+    "jp": "視察；小旅行"
+  },
+  {
+    "id": 44,
+    "headword": "cashier",
+    "pos": "名",
+    "jp": "勘定係；レジ係"
+  },
+  {
+    "id": 45,
+    "headword": "starting salary",
+    "pos": "名",
+    "jp": "初任給"
+  },
+  {
+    "id": 46,
+    "headword": "chairman",
+    "pos": "名",
+    "jp": "議長"
+  },
+  {
+    "id": 47,
+    "headword": "ballroom",
+    "pos": "名",
+    "jp": "（ホテルなどの）舞踊場"
+  },
+  {
+    "id": 48,
+    "headword": "auditorium",
+    "pos": "名",
+    "jp": "講堂"
+  },
+  {
+    "id": 49,
+    "headword": "telephone directory",
+    "pos": "名",
+    "jp": "電話帳"
+  },
+  {
+    "id": 50,
+    "headword": "clerk",
+    "pos": "名",
+    "jp": "事務員"
+  },
+  {
+    "id": 51,
+    "headword": "cash",
+    "pos": "名",
+    "jp": "現金"
+  },
+  {
+    "id": 52,
+    "headword": "guideline",
+    "pos": "名",
+    "jp": "指針"
+  },
+  {
+    "id": 53,
+    "headword": "appendix",
+    "pos": "名",
+    "jp": "付録；追加"
+  },
+  {
+    "id": 54,
+    "headword": "grain",
+    "pos": "名",
+    "jp": "穀物"
+  },
+  {
+    "id": 55,
+    "headword": "attorney",
+    "pos": "名",
+    "jp": "弁護士"
+  },
+  {
+    "id": 56,
+    "headword": "goodwill",
+    "pos": "名",
+    "jp": "親善"
+  },
+  {
+    "id": 57,
+    "headword": "fixed salary",
+    "pos": "名",
+    "jp": "固定給"
+  },
+  {
+    "id": 58,
+    "headword": "audit",
+    "pos": "名",
+    "jp": "会計監査"
+  },
+  {
+    "id": 59,
+    "headword": "firsthand",
+    "pos": "副",
+    "jp": "直接に"
+  },
+  {
+    "id": 60,
+    "headword": "governor",
+    "pos": "名",
+    "jp": "州知事"
+  },
+  {
+    "id": 61,
+    "headword": "agency",
+    "pos": "名",
+    "jp": "代理店"
+  },
+  {
+    "id": 62,
+    "headword": "install",
+    "pos": "動",
+    "jp": "（装置を）取り付ける"
+  },
+  {
+    "id": 63,
+    "headword": "initiative",
+    "pos": "名",
+    "jp": "進取の精神"
+  },
+  {
+    "id": 64,
+    "headword": "inhabitant",
+    "pos": "名",
+    "jp": "居住者"
+  },
+  {
+    "id": 65,
+    "headword": "absentee",
+    "pos": "名",
+    "jp": "欠席者"
+  },
+  {
+    "id": 66,
+    "headword": "accountant",
+    "pos": "名",
+    "jp": "会計士"
+  },
+  {
+    "id": 67,
+    "headword": "headline",
+    "pos": "名",
+    "jp": "（新聞などの）大見出し"
+  },
+  {
+    "id": 68,
+    "headword": "index",
+    "pos": "名",
+    "jp": "索引；指数"
+  },
+  {
+    "id": 69,
+    "headword": "anniversary",
+    "pos": "名",
+    "jp": "（毎年の）記念日"
+  },
+  {
+    "id": 70,
+    "headword": "identification",
+    "pos": "名",
+    "jp": "身分証明"
+  },
+  {
+    "id": 71,
+    "headword": "agenda",
+    "pos": "名",
+    "jp": "議題"
+  },
+  {
+    "id": 72,
+    "headword": "amateur",
+    "pos": "名",
+    "jp": "素人"
+  },
+  {
+    "id": 73,
+    "headword": "highlight",
+    "pos": "名",
+    "jp": "呼び物；ハイライト"
+  },
+  {
+    "id": 74,
+    "headword": "headquarters",
+    "pos": "名",
+    "jp": "本部"
+  },
+  {
+    "id": 75,
+    "headword": "harvest",
+    "pos": "名",
+    "jp": "収穫"
+  },
+  {
+    "id": 76,
+    "headword": "indirect",
+    "pos": "形",
+    "jp": "間接的な"
+  },
+  {
+    "id": 77,
+    "headword": "discount",
+    "pos": "名",
+    "jp": "割引；値引き"
+  },
+  {
+    "id": 78,
+    "headword": "chamber",
+    "pos": "名",
+    "jp": "集会場"
+  },
+  {
+    "id": 79,
+    "headword": "commission",
+    "pos": "名",
+    "jp": "（代理）手数料"
+  },
+  {
+    "id": 80,
+    "headword": "commitment",
+    "pos": "名",
+    "jp": "委託；委任"
+  },
+  {
+    "id": 81,
+    "headword": "commuter",
+    "pos": "名",
+    "jp": "通勤者"
+  },
+  {
+    "id": 82,
+    "headword": "congressman",
+    "pos": "名",
+    "jp": "下院議員"
+  },
+  {
+    "id": 83,
+    "headword": "corporate",
+    "pos": "形",
+    "jp": "法人組織の"
+  },
+  {
+    "id": 84,
+    "headword": "correspondence",
+    "pos": "名",
+    "jp": "文通；通信"
+  },
+  {
+    "id": 85,
+    "headword": "deposit",
+    "pos": "動",
+    "jp": "貯金する"
+  },
+  {
+    "id": 86,
+    "headword": "exchange",
+    "pos": "動",
+    "jp": "両替する"
+  },
+  {
+    "id": 87,
+    "headword": "electrician",
+    "pos": "名",
+    "jp": "電気技術者"
+  },
+  {
+    "id": 88,
+    "headword": "banquet",
+    "pos": "名",
+    "jp": "（公式の）宴会"
+  },
+  {
+    "id": 89,
+    "headword": "bargain",
+    "pos": "名",
+    "jp": "有利な取引；契約"
+  },
+  {
+    "id": 90,
+    "headword": "bid",
+    "pos": "名",
+    "jp": "入札"
+  },
+  {
+    "id": 91,
+    "headword": "debit",
+    "pos": "名",
+    "jp": "（帳簿の）借方"
+  },
+  {
+    "id": 92,
+    "headword": "enrollment",
+    "pos": "名",
+    "jp": "入会；加入"
+  },
+  {
+    "id": 93,
+    "headword": "diplomat",
+    "pos": "名",
+    "jp": "修了証書"
+  },
+  {
+    "id": 94,
+    "headword": "employee",
+    "pos": "名",
+    "jp": "従業員"
+  },
+  {
+    "id": 95,
+    "headword": "director",
+    "pos": "名",
+    "jp": "重役；取締役"
+  },
+  {
+    "id": 96,
+    "headword": "bond",
+    "pos": "名",
+    "jp": "拘束；債権"
+  },
+  {
+    "id": 97,
+    "headword": "educator",
+    "pos": "名",
+    "jp": "教育学者；先生"
+  },
+  {
+    "id": 98,
+    "headword": "earnings",
+    "pos": "名",
+    "jp": "収入"
+  },
+  {
+    "id": 99,
+    "headword": "duplicate",
+    "pos": "動",
+    "jp": "複製する"
+  },
+  {
+    "id": 100,
+    "headword": "distributor",
+    "pos": "名",
+    "jp": "販売代理店"
+  },
+  {
+    "id": 101,
+    "headword": "extension",
+    "pos": "名",
+    "jp": "（電話の）内線"
+  },
+  {
+    "id": 102,
+    "headword": "commander",
+    "pos": "名",
+    "jp": "命令者；指揮官"
+  },
+  {
+    "id": 103,
+    "headword": "upcoming",
+    "pos": "形",
+    "jp": "近く発表の"
+  },
+  {
+    "id": 104,
+    "headword": "refund",
+    "pos": "名",
+    "jp": "返済金"
+  },
+  {
+    "id": 105,
+    "headword": "landlord",
+    "pos": "名",
+    "jp": "家主"
+  },
+  {
+    "id": 106,
+    "headword": "trade",
+    "pos": "名",
+    "jp": "商売；貿易"
+  },
+  {
+    "id": 107,
+    "headword": "internal",
+    "pos": "形",
+    "jp": "国内の；内部の"
+  },
+  {
+    "id": 108,
+    "headword": "recruit",
+    "pos": "名",
+    "jp": "新入社員"
+  },
+  {
+    "id": 109,
+    "headword": "pharmacy",
+    "pos": "名",
+    "jp": "薬局"
+  },
+  {
+    "id": 110,
+    "headword": "unemployment",
+    "pos": "名",
+    "jp": "失業"
+  },
+  {
+    "id": 111,
+    "headword": "tenant",
+    "pos": "名",
+    "jp": "賃借人"
+  },
+  {
+    "id": 112,
+    "headword": "update",
+    "pos": "動",
+    "jp": "最新式にする"
+  },
+  {
+    "id": 113,
+    "headword": "cancel",
+    "pos": "動",
+    "jp": "取り消す；清算する"
+  },
+  {
+    "id": 114,
+    "headword": "questionnaire",
+    "pos": "名",
+    "jp": "アンケート"
+  },
+  {
+    "id": 115,
+    "headword": "brokerage",
+    "pos": "名",
+    "jp": "仲買手数料"
+  },
+  {
+    "id": 116,
+    "headword": "brochure",
+    "pos": "名",
+    "jp": "パンフレット"
+  },
+  {
+    "id": 117,
+    "headword": "breakdown",
+    "pos": "名",
+    "jp": "（機械の）故障"
+  },
+  {
+    "id": 118,
+    "headword": "boycott",
+    "pos": "名",
+    "jp": "不買運動"
+  },
+  {
+    "id": 119,
+    "headword": "quarterly",
+    "pos": "形",
+    "jp": "年４回の；季節ごとの"
+  },
+  {
+    "id": 120,
+    "headword": "utilities",
+    "pos": "名",
+    "jp": "電気・ガス・水道料"
+  },
+  {
+    "id": 121,
+    "headword": "province",
+    "pos": "名",
+    "jp": "州；地域"
+  },
+  {
+    "id": 122,
+    "headword": "superintendent",
+    "pos": "名",
+    "jp": "指導監督者；管理者"
+  },
+  {
+    "id": 123,
+    "headword": "rear",
+    "pos": "名",
+    "jp": "背後；後方"
+  },
+  {
+    "id": 124,
+    "headword": "secondhand",
+    "pos": "形",
+    "jp": "中古の"
+  },
+  {
+    "id": 125,
+    "headword": "skyscraper",
+    "pos": "名",
+    "jp": "超高層ビル"
+  },
+  {
+    "id": 126,
+    "headword": "sightseeing",
+    "pos": "名",
+    "jp": "観光"
+  },
+  {
+    "id": 127,
+    "headword": "supplier",
+    "pos": "名",
+    "jp": "部品製造業者"
+  },
+  {
+    "id": 128,
+    "headword": "shorthand",
+    "pos": "名",
+    "jp": "速記"
+  },
+  {
+    "id": 129,
+    "headword": "shipping",
+    "pos": "名",
+    "jp": "船積み"
+  },
+  {
+    "id": 130,
+    "headword": "stockholder",
+    "pos": "名",
+    "jp": "株主"
+  },
+  {
+    "id": 131,
+    "headword": "exclusive",
+    "pos": "形",
+    "jp": "独占的な"
+  },
+  {
+    "id": 132,
+    "headword": "lawsuit",
+    "pos": "名",
+    "jp": "訴訟；告訴"
+  },
+  {
+    "id": 133,
+    "headword": "itinerary",
+    "pos": "名",
+    "jp": "旅行計画"
+  },
+  {
+    "id": 134,
+    "headword": "invoice",
+    "pos": "名",
+    "jp": "（商業）送り状"
+  },
+  {
+    "id": 135,
+    "headword": "inventory",
+    "pos": "名",
+    "jp": "在庫調べ；棚卸し"
+  },
+  {
+    "id": 136,
+    "headword": "lodging",
+    "pos": "名",
+    "jp": "宿泊（設備）"
+  },
+  {
+    "id": 137,
+    "headword": "peddler",
+    "pos": "名",
+    "jp": "行商人"
+  },
+  {
+    "id": 138,
+    "headword": "veteran",
+    "pos": "名",
+    "jp": "退役軍人"
+  },
+  {
+    "id": 139,
+    "headword": "personnel",
+    "pos": "名",
+    "jp": "人事課；全職員"
+  },
+  {
+    "id": 140,
+    "headword": "registered mail",
+    "pos": "名",
+    "jp": "書留郵便"
+  },
+  {
+    "id": 141,
+    "headword": "vice-president",
+    "pos": "名",
+    "jp": "副社長；副大統領"
+  },
+  {
+    "id": 142,
+    "headword": "surface mail",
+    "pos": "名",
+    "jp": "船便"
+  },
+  {
+    "id": 143,
+    "headword": "registration",
+    "pos": "名",
+    "jp": "登録；登記"
+  },
+  {
+    "id": 144,
+    "headword": "scandal",
+    "pos": "名",
+    "jp": "醜聞；スキャンダル"
+  },
+  {
+    "id": 145,
+    "headword": "pension",
+    "pos": "名",
+    "jp": "年金"
+  },
+  {
+    "id": 146,
+    "headword": "peer",
+    "pos": "名",
+    "jp": "同僚"
+  },
+  {
+    "id": 147,
+    "headword": "symposium",
+    "pos": "名",
+    "jp": "座談会；シンポジウム"
+  },
+  {
+    "id": 148,
+    "headword": "saving",
+    "pos": "名",
+    "jp": "貯金；節約"
+  },
+  {
+    "id": 149,
+    "headword": "retail",
+    "pos": "名",
+    "jp": "小売"
+  },
+  {
+    "id": 150,
+    "headword": "resort",
+    "pos": "名",
+    "jp": "行楽地；方策"
+  },
+  {
+    "id": 151,
+    "headword": "vessel",
+    "pos": "名",
+    "jp": "船；血管"
+  },
+  {
+    "id": 152,
+    "headword": "session",
+    "pos": "名",
+    "jp": "会合；学期"
+  },
+  {
+    "id": 153,
+    "headword": "recipient",
+    "pos": "名",
+    "jp": "受取人"
+  },
+  {
+    "id": 154,
+    "headword": "mechanics",
+    "pos": "名",
+    "jp": "機構；仕組み"
+  },
+  {
+    "id": 155,
+    "headword": "predecessor",
+    "pos": "名",
+    "jp": "前任者；先輩"
+  },
+  {
+    "id": 156,
+    "headword": "manufacturer",
+    "pos": "名",
+    "jp": "製造業者；メーカー"
+  },
+  {
+    "id": 157,
+    "headword": "maestro",
+    "pos": "名",
+    "jp": "大家；巨匠"
+  },
+  {
+    "id": 158,
+    "headword": "luncheon",
+    "pos": "名",
+    "jp": "昼食（会）"
+  },
+  {
+    "id": 159,
+    "headword": "lottery",
+    "pos": "名",
+    "jp": "宝くじ；抽選"
+  },
+  {
+    "id": 160,
+    "headword": "reduction",
+    "pos": "名",
+    "jp": "割引"
+  },
+  {
+    "id": 161,
+    "headword": "liability",
+    "pos": "名",
+    "jp": "負債"
+  },
+  {
+    "id": 162,
+    "headword": "millionaire",
+    "pos": " 名 ",
+    "jp": "大金持ち；大"
+  },
+  {
+    "id": 163,
+    "headword": "developer",
+    "pos": "名",
+    "jp": "宅地開発業者招く"
+  },
+  {
+    "id": 164,
+    "headword": "pedestrian",
+    "pos": "名",
+    "jp": "歩行者"
+  },
+  {
+    "id": 165,
+    "headword": "minister",
+    "pos": "名",
+    "jp": "大臣"
+  },
+  {
+    "id": 166,
+    "headword": "patron",
+    "pos": "名",
+    "jp": "顧客"
+  },
+  {
+    "id": 167,
+    "headword": "warehouse",
+    "pos": "名",
+    "jp": "倉庫；問屋"
+  },
+  {
+    "id": 168,
+    "headword": "wholesale",
+    "pos": "名",
+    "jp": "卸売り"
+  },
+  {
+    "id": 169,
+    "headword": "outdoors",
+    "pos": "副",
+    "jp": "野外で"
+  },
+  {
+    "id": 170,
+    "headword": "option",
+    "pos": "名",
+    "jp": "随意；選択権"
+  },
+  {
+    "id": 171,
+    "headword": "work load",
+    "pos": "名",
+    "jp": "作業負荷；標準作業量"
+  },
+  {
+    "id": 172,
+    "headword": "visa",
+    "pos": "名",
+    "jp": "査証；ビザ"
+  },
+  {
+    "id": 173,
+    "headword": "tariff",
+    "pos": "名",
+    "jp": "関税表；運賃表"
+  },
+  {
+    "id": 174,
+    "headword": "gratuity",
+    "pos": "名",
+    "jp": "こころづけ；チップ"
+  },
+  {
+    "id": 175,
+    "headword": "supervise",
+    "pos": "動",
+    "jp": "監督する"
+  },
+  {
+    "id": 176,
+    "headword": "dividend",
+    "pos": "名",
+    "jp": "（株の）配当"
+  },
+  {
+    "id": 177,
+    "headword": "obituary",
+    "pos": "名",
+    "jp": "死亡記事"
+  },
+  {
+    "id": 178,
+    "headword": "incur",
+    "pos": "動",
+    "jp": "（損害などを）"
+  },
+  {
+    "id": 179,
+    "headword": "workshop",
+    "pos": "名",
+    "jp": "職場；作業場"
+  },
+  {
+    "id": 180,
+    "headword": "infringement",
+    "pos": "名",
+    "jp": "法律違反；版権侵害"
+  },
+  {
+    "id": 181,
+    "headword": "incidental expense",
+    "pos": "名",
+    "jp": "雑費"
+  },
+  {
+    "id": 182,
+    "headword": "nominal",
+    "pos": "形",
+    "jp": "名目上の"
+  },
+  {
+    "id": 183,
+    "headword": "fiscal",
+    "pos": "形",
+    "jp": "会計の"
+  },
+  {
+    "id": 184,
+    "headword": "overdue",
+    "pos": "形",
+    "jp": "支払期限を過ぎた"
+  },
+  {
+    "id": 185,
+    "headword": "exempt",
+    "pos": "動",
+    "jp": "免除する"
+  },
+  {
+    "id": 186,
+    "headword": "endorse",
+    "pos": "動",
+    "jp": "（手形に）裏書する"
+  },
+  {
+    "id": 187,
+    "headword": "cuisine",
+    "pos": "名",
+    "jp": "料理（法）"
+  },
+  {
+    "id": 188,
+    "headword": "petty",
+    "pos": "形",
+    "jp": "ささいな"
+  },
+  {
+    "id": 189,
+    "headword": "smuggle",
+    "pos": "動",
+    "jp": "密輸入する"
+  },
+  {
+    "id": 190,
+    "headword": "proximity",
+    "pos": "名",
+    "jp": "近接；近いこと"
+  },
+  {
+    "id": 191,
+    "headword": "quota",
+    "pos": "名",
+    "jp": "割り当て；持分"
+  },
+  {
+    "id": 192,
+    "headword": "deficit",
+    "pos": "名",
+    "jp": "欠損；赤字"
+  },
+  {
+    "id": 193,
+    "headword": "defer",
+    "pos": "動",
+    "jp": "延期する"
+  },
+  {
+    "id": 194,
+    "headword": "curtail",
+    "pos": "動",
+    "jp": "（費用を）節減する"
+  },
+  {
+    "id": 195,
+    "headword": "reimburse",
+    "pos": "動",
+    "jp": "弁償する"
+  },
+  {
+    "id": 196,
+    "headword": "remit",
+    "pos": "動",
+    "jp": "送金する"
+  },
+  {
+    "id": 197,
+    "headword": "complimentary",
+    "pos": "形",
+    "jp": "無料の"
+  },
+  {
+    "id": 198,
+    "headword": "jury",
+    "pos": "名",
+    "jp": "陪審"
+  },
+  {
+    "id": 199,
+    "headword": "celebrity",
+    "pos": "名",
+    "jp": "名士"
+  },
+  {
+    "id": 200,
+    "headword": "perjury",
+    "pos": "名",
+    "jp": "偽証（罪）"
+  }
+]
